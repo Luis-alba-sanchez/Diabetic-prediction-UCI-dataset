@@ -1,0 +1,12 @@
+Model 1: LightGBM Classifier
+For a binary objective (objective='binary'), LightGBM uses the log loss function, also known as binary cross-entropy. This function is optimized for binary classification problems, where the model predicts a probability between 0 and 1.
+This function heavily penalizes both confident and incorrect predictions, thus encouraging the model to be well-calibrated in terms of probabilities.
+
+
+Model 2: XGBoost Classifier
+binary:logistic: This refers to log loss (binary cross-entropy), identical to that used by LightGBM for binary classification problems.
+eval_metric='logloss': Confirms that the evaluation metric used during training is also log loss, which is consistent with the objective.
+
+
+Model 3: Random Forest Classifier
+The Gini impurity criterion is used, and it does not involve "loss functions" in the classical sense (like log loss), but rather impurity measures used to construct the trees. The model will minimize impurity at each split to improve class separation.
