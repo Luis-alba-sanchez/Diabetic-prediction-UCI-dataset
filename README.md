@@ -18,4 +18,4 @@ To meet these objectives, this report is structured around the following section
 - Discussion: A critical analysis of the results, a comparison with previous work, and the project's limitations and potential improvements.
 - Conclusion: A summary of the main findings and a reflection on the study's practical and theoretical implications.
 
-This structure aims to provide a comprehensive understanding of the my project, from the formulation of the problem to the interpretation of the results, including the methodological and analytical choices made.
+This structure aims to provide a comprehensive understanding of my project, from the formulation of the problem to the interpretation of the results, including the methodological and analytical choices made.
